@@ -47,7 +47,7 @@
     "svg-url-loader": "^8.1.0",
     "tailwindcss": "^4.3.3",
     "webpack": "^5.114.4",
-    "webpack-cli": "^7.3.3"
+    "webpack-cli": "^8.0.0"
   },
   "scripts": {
     "dev": "webpack --mode=development --progress --color --watch",
